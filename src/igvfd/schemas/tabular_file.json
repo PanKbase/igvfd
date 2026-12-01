@@ -110,6 +110,7 @@
             "enum": [
                 "barcode to element mapping",
                 "barcode to sample mapping",
+                "cell-cell communication scores",
                 "data table",
                 "differential gene expression quantifications",
                 "differential transcript expression quantifications",
