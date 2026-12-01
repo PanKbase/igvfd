@@ -1,6 +1,6 @@
 {
-    "hash": "07038a56b14dc5a7dc8023ee90c45462",
-    "index_name": "image_file_07038a56",
+    "hash": "3be4ba029fe194a4c063103a1dd21267",
+    "index_name": "image_file_3be4ba02",
     "item_type": "image_file",
     "mapping": {
         "dynamic_templates": [
@@ -518,6 +518,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

@@ -183,6 +183,7 @@ ANNOTATION_TYPE_TO_CATEGORY = {
     'qtl_colocalization': 'QTL and fine-mapping',
     'qtl_summary_statistics': 'QTL and fine-mapping',
     'credible_set_ld': 'QTL and fine-mapping',
+    'cell_cell_communication': 'Cell-cell communication',
     'unclear': 'Unclear',
 }
 
@@ -219,6 +220,7 @@ class AnalysisSet(FileSet):
                 'Islet function',
                 'Resource',
                 'QTL and fine-mapping',
+                'Cell-cell communication',
                 'Unclear',
             ],
             'notSubmittable': True,

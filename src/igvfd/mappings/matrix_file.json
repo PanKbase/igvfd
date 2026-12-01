@@ -1,6 +1,6 @@
 {
-    "hash": "8654ce421820f199623c8e554ded1416",
-    "index_name": "matrix_file_8654ce42",
+    "hash": "00ddebf730400a84be19cd01f092e8c5",
+    "index_name": "matrix_file_00ddebf7",
     "item_type": "matrix_file",
     "mapping": {
         "dynamic_templates": [
@@ -527,6 +527,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

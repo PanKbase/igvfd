@@ -1,6 +1,6 @@
 {
-    "hash": "5e73f7742c192bd0eb3620058c911d61",
-    "index_name": "human_beta_cell_line_5e73f774",
+    "hash": "3a0345268b6b52c5d729ea8851b8fa4f",
+    "index_name": "human_beta_cell_line_3a034526",
     "item_type": "human_beta_cell_line",
     "mapping": {
         "dynamic_templates": [
@@ -1191,6 +1191,9 @@
                                     "awards": {
                                         "type": "keyword"
                                     },
+                                    "consortium_name": {
+                                        "type": "keyword"
+                                    },
                                     "creation_timestamp": {
                                         "type": "keyword"
                                     },
@@ -1601,6 +1604,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {
@@ -2674,6 +2680,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

@@ -1,6 +1,6 @@
 {
-    "hash": "f2a484b1e5f023dfaa89510bbd2956a2",
-    "index_name": "auxiliary_set_f2a484b1",
+    "hash": "fd35610998f2db3435b53575ec923ff1",
+    "index_name": "auxiliary_set_fd356109",
     "item_type": "auxiliary_set",
     "mapping": {
         "dynamic_templates": [
@@ -1649,6 +1649,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

@@ -1,6 +1,6 @@
 {
-    "hash": "9fe90680538b3b5216eff67197d76a18",
-    "index_name": "model_file_9fe90680",
+    "hash": "055bf1fc3ec69ad26b9e2cad76db27f8",
+    "index_name": "model_file_055bf1fc",
     "item_type": "model_file",
     "mapping": {
         "dynamic_templates": [
@@ -530,6 +530,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

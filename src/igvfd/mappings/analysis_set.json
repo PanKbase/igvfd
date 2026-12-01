@@ -1,6 +1,6 @@
 {
-    "hash": "481270f7c43fae99619fdba367fe4f28",
-    "index_name": "analysis_set_481270f7",
+    "hash": "066b90a5f56859a71f1d4f592f122890",
+    "index_name": "analysis_set_066b90a5",
     "item_type": "analysis_set",
     "mapping": {
         "dynamic_templates": [
@@ -2143,6 +2143,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

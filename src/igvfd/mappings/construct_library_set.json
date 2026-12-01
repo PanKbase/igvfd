@@ -1,6 +1,6 @@
 {
-    "hash": "3fb4a8d94792edab88e471692e4dc2ce",
-    "index_name": "construct_library_set_3fb4a8d9",
+    "hash": "388eb63efa23efa1e45a3ed27b69e87f",
+    "index_name": "construct_library_set_388eb63e",
     "item_type": "construct_library_set",
     "mapping": {
         "dynamic_templates": [
@@ -1831,6 +1831,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

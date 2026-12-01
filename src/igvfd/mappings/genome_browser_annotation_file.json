@@ -1,6 +1,6 @@
 {
-    "hash": "e76e64a3eb3865569c90bc033f161dc5",
-    "index_name": "genome_browser_annotation_file_e76e64a3",
+    "hash": "11b3bd076ef0745eb7491d188e61b75e",
+    "index_name": "genome_browser_annotation_file_11b3bd07",
     "item_type": "genome_browser_annotation_file",
     "mapping": {
         "dynamic_templates": [
@@ -524,6 +524,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

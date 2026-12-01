@@ -1,6 +1,6 @@
 {
-    "hash": "7de2d4a69b35da0fb8a5640d82a453f2",
-    "index_name": "in_vitro_system_7de2d4a6",
+    "hash": "6c3ab16b39372f417a9e43b513f61064",
+    "index_name": "in_vitro_system_6c3ab16b",
     "item_type": "in_vitro_system",
     "mapping": {
         "dynamic_templates": [
@@ -1324,6 +1324,9 @@
                                     "awards": {
                                         "type": "keyword"
                                     },
+                                    "consortium_name": {
+                                        "type": "keyword"
+                                    },
                                     "creation_timestamp": {
                                         "type": "keyword"
                                     },
@@ -1730,6 +1733,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {
@@ -3359,6 +3365,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

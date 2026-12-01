@@ -1,6 +1,6 @@
 {
-    "hash": "bd1c0f8de678e2eeebe19438c70386f3",
-    "index_name": "prediction_set_bd1c0f8d",
+    "hash": "0e040fbc3825471147a22c7648806321",
+    "index_name": "prediction_set_0e040fbc",
     "item_type": "prediction_set",
     "mapping": {
         "dynamic_templates": [
@@ -1652,6 +1652,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

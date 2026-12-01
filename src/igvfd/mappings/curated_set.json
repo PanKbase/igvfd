@@ -1,6 +1,6 @@
 {
-    "hash": "4041943a24301e1ebe338177932d7a4a",
-    "index_name": "curated_set_4041943a",
+    "hash": "0dba247d19e14270921d3e84d1cbb10e",
+    "index_name": "curated_set_0dba247d",
     "item_type": "curated_set",
     "mapping": {
         "dynamic_templates": [
@@ -1653,6 +1653,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

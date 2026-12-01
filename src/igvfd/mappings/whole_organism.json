@@ -1,6 +1,6 @@
 {
-    "hash": "9b9a02914d114c28a808b0cb222a38d5",
-    "index_name": "whole_organism_9b9a0291",
+    "hash": "46f44d267dd925d57363ce17ed5afd5d",
+    "index_name": "whole_organism_46f44d26",
     "item_type": "whole_organism",
     "mapping": {
         "dynamic_templates": [
@@ -1171,6 +1171,9 @@
                                     "awards": {
                                         "type": "keyword"
                                     },
+                                    "consortium_name": {
+                                        "type": "keyword"
+                                    },
                                     "creation_timestamp": {
                                         "type": "keyword"
                                     },
@@ -1574,6 +1577,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {
@@ -2640,6 +2646,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

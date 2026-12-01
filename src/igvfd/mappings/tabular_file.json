@@ -1,6 +1,6 @@
 {
-    "hash": "81a0f4b046b6fc4e60a56fad16a3f5c5",
-    "index_name": "tabular_file_81a0f4b0",
+    "hash": "78daa852a460b090c0cdca7dab38fe82",
+    "index_name": "tabular_file_78daa852",
     "item_type": "tabular_file",
     "mapping": {
         "dynamic_templates": [
@@ -536,6 +536,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

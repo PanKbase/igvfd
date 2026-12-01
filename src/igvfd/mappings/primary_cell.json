@@ -1,6 +1,6 @@
 {
-    "hash": "fded52d8c62e188a6c8cc1f3912870aa",
-    "index_name": "primary_cell_fded52d8",
+    "hash": "8cd9ed86983eae163b4b70136fee624d",
+    "index_name": "primary_cell_8cd9ed86",
     "item_type": "primary_cell",
     "mapping": {
         "dynamic_templates": [
@@ -1171,6 +1171,9 @@
                                     "awards": {
                                         "type": "keyword"
                                     },
+                                    "consortium_name": {
+                                        "type": "keyword"
+                                    },
                                     "creation_timestamp": {
                                         "type": "keyword"
                                     },
@@ -1574,6 +1577,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {
@@ -2649,6 +2655,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

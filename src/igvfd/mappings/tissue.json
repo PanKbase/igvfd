@@ -1,6 +1,6 @@
 {
-    "hash": "535fa43de60b359417d272b46065978d",
-    "index_name": "tissue_535fa43d",
+    "hash": "9a72e0e7c9c2ea9db6c615fdb8cc82d6",
+    "index_name": "tissue_9a72e0e7",
     "item_type": "tissue",
     "mapping": {
         "dynamic_templates": [
@@ -1174,6 +1174,9 @@
                                     "awards": {
                                         "type": "keyword"
                                     },
+                                    "consortium_name": {
+                                        "type": "keyword"
+                                    },
                                     "creation_timestamp": {
                                         "type": "keyword"
                                     },
@@ -1577,6 +1580,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {
@@ -2658,6 +2664,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

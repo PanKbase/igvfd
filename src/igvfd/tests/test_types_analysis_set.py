@@ -141,6 +141,13 @@ def test_annotation_category(testapp, analysis_set_base, measurement_set):
 
     testapp.patch_json(
         analysis_set_base['@id'],
+        {'annotation_type': 'cell_cell_communication'}
+    )
+    res = testapp.get(analysis_set_base['@id']).json
+    assert res['annotation_category'] == 'Cell-cell communication'
+
+    testapp.patch_json(
+        analysis_set_base['@id'],
         {'annotation_type': 'unclear'}
     )
     res = testapp.get(analysis_set_base['@id']).json

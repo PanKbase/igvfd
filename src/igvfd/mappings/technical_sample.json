@@ -1,6 +1,6 @@
 {
-    "hash": "f7befb54e253309df45a5ee0a4ffb44b",
-    "index_name": "technical_sample_f7befb54",
+    "hash": "acceabb0daab533ef267ef990f9a2ecb",
+    "index_name": "technical_sample_acceabb0",
     "item_type": "technical_sample",
     "mapping": {
         "dynamic_templates": [
@@ -530,6 +530,9 @@
                                     "awards": {
                                         "type": "keyword"
                                     },
+                                    "consortium_name": {
+                                        "type": "keyword"
+                                    },
                                     "creation_timestamp": {
                                         "type": "keyword"
                                     },
@@ -861,6 +864,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {
@@ -1800,6 +1806,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

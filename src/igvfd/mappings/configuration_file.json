@@ -1,6 +1,6 @@
 {
-    "hash": "c3d7cad7d1b2baecb97aea59f34c7511",
-    "index_name": "configuration_file_c3d7cad7",
+    "hash": "857dbd81d84bf83927fb9e6f0c2aa839",
+    "index_name": "configuration_file_857dbd81",
     "item_type": "configuration_file",
     "mapping": {
         "dynamic_templates": [
@@ -518,6 +518,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

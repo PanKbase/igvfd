@@ -1,6 +1,6 @@
 {
-    "hash": "10c7980b108683137f08baa98fd8d0aa",
-    "index_name": "alignment_file_10c7980b",
+    "hash": "05bf13dd0b099cc6ad71f8de1a3ec9cf",
+    "index_name": "alignment_file_05bf13dd",
     "item_type": "alignment_file",
     "mapping": {
         "dynamic_templates": [
@@ -545,6 +545,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

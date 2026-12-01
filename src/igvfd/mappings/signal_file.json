@@ -1,6 +1,6 @@
 {
-    "hash": "f3f9edab33e4bd6a2b8f99878eb069e0",
-    "index_name": "signal_file_f3f9edab",
+    "hash": "55ea4a1c6d4e916c77973ecd4ef6013f",
+    "index_name": "signal_file_55ea4a1c",
     "item_type": "signal_file",
     "mapping": {
         "dynamic_templates": [
@@ -533,6 +533,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

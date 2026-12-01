@@ -1,6 +1,6 @@
 {
-    "hash": "226b4bce6c871f3c8031abe4b9bdf533",
-    "index_name": "primary_islet_226b4bce",
+    "hash": "a3516bf74a8529a7ce8f7729751739dc",
+    "index_name": "primary_islet_a3516bf7",
     "item_type": "primary_islet",
     "mapping": {
         "dynamic_templates": [
@@ -1198,6 +1198,9 @@
                                     "awards": {
                                         "type": "keyword"
                                     },
+                                    "consortium_name": {
+                                        "type": "keyword"
+                                    },
                                     "creation_timestamp": {
                                         "type": "keyword"
                                     },
@@ -1649,6 +1652,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {
@@ -2859,6 +2865,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

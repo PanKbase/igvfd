@@ -1,6 +1,6 @@
 {
-    "hash": "acb91d768031f0ed6bed28de7818519d",
-    "index_name": "sequence_file_acb91d76",
+    "hash": "f6987ea841e2a137d35e5985c7b8936d",
+    "index_name": "sequence_file_f6987ea8",
     "item_type": "sequence_file",
     "mapping": {
         "dynamic_templates": [
@@ -539,6 +539,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {

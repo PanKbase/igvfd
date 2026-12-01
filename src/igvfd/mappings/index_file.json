@@ -1,6 +1,6 @@
 {
-    "hash": "db0f12ca2afb17f85918154b5e3eb03c",
-    "index_name": "index_file_db0f12ca",
+    "hash": "aef0577d6fdf92661f709f702a36bca3",
+    "index_name": "index_file_aef0577d",
     "item_type": "index_file",
     "mapping": {
         "dynamic_templates": [
@@ -538,6 +538,9 @@
                                 "type": "keyword"
                             },
                             "awards": {
+                                "type": "keyword"
+                            },
+                            "consortium_name": {
                                 "type": "keyword"
                             },
                             "creation_timestamp": {
