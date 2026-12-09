@@ -53,7 +53,7 @@ class IGVFRoot(Root):
     @reify
     def __acl__(self):
         acl = acl_from_settings(self.registry.settings) + [
-            (Allow, Everyone, ['list', 'search', 'search_audit', 'audit', 'signup']),
+            (Allow, Everyone, ['list', 'search', 'search_audit', 'audit']),
             (Allow, 'group.admin', ALL_PERMISSIONS),
             # Avoid schema validation errors during audit
             (Allow, 'remoteuser.EMBED', 'admin_only'),
