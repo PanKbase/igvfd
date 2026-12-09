@@ -5,6 +5,10 @@ from snovault import TYPES
 from snovault.elasticsearch.searches.interfaces import SEARCH_CONFIG
 from snosearch.parsers import QueryString
 from snovault.compat import bytes_
+from igvfd.donor_privacy import is_hidden_path
+from igvfd.donor_privacy import searches_donors
+from igvfd.donor_privacy import sees_full_donors
+from igvfd.donor_privacy import strip_donors
 from igvfd.searches.generator import search_generator
 
 import datetime
@@ -46,6 +50,23 @@ def lookup_column_value(value, path):
         if n not in deduped_nodes:
             deduped_nodes.append(n)
     return u','.join(u'{}'.format(n) for n in deduped_nodes)
+
+
+def public_columns(request, columns):
+    """Drop columns that anonymous users may not see (hidden human donor fields)."""
+    if sees_full_donors(request):
+        return columns
+    donor_search = searches_donors(request)
+    return OrderedDict(
+        (field, column) for field, column in columns.items()
+        if not is_hidden_path(field, donor_search)
+    )
+
+
+def public_item(request, item):
+    if sees_full_donors(request):
+        return item
+    return strip_donors(item)
 
 
 def format_row(columns):
@@ -108,7 +129,7 @@ def report_download(context, request):
     type_str = types[0]
     schema = request.registry[TYPES][type_str].schema
     search_config = request.registry[SEARCH_CONFIG].as_dict()[type_str]
-    columns = list_visible_columns_for_schemas(request, schema, search_config)
+    columns = public_columns(request, list_visible_columns_for_schemas(request, schema, search_config))
     snake_type = _convert_camel_to_snake(type_str).replace("'", '')
     results = search_generator(request)
 
@@ -126,6 +147,7 @@ def report_download(context, request):
         yield format_header()
         yield format_row(header)
         for item in results['@graph']:
+            item = public_item(request, item)
             values = [lookup_column_value(item, path) for path in columns]
             yield format_row(values)
 
@@ -189,7 +211,7 @@ def multitype_report_download(context, request):
     query_string = qs.get_query_string()
     response = request.embed(f'/multireport?{query_string}')
     facets = response['facets']
-    columns = response['result_columns']
+    columns = public_columns(request, response['result_columns'])
     abstract_types = get_abstract_types(request)
     types_in_search_result = []
     for facet in facets:
@@ -227,6 +249,7 @@ def multitype_report_download(context, request):
         yield format_row(header_row)
         for item in results['@graph']:
             id = item['@id']
+            item = public_item(request, item)
             values = [lookup_column_value(item, path) for path in columns]
             yield format_row_full_url(values, href_index, request.host_url, id)
 

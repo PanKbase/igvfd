@@ -1,4 +1,5 @@
 from pyramid.view import view_config
+from igvfd.donor_privacy import public_item_types
 from igvfd.searches.defaults import DEFAULT_ITEM_TYPES
 from igvfd.searches.defaults import RESERVED_KEYS
 from igvfd.searches.defaults import TOP_HITS_ITEM_TYPES
@@ -69,7 +70,7 @@ def search(context, request):
             IDResponseField(),
             ContextResponseField(),
             BasicSearchWithFacetsResponseField(
-                default_item_types=DEFAULT_ITEM_TYPES,
+                default_item_types=public_item_types(request, DEFAULT_ITEM_TYPES),
                 reserved_keys=RESERVED_KEYS,
             ),
             AllResponseField(),
@@ -101,7 +102,7 @@ def report(context, request):
             IDResponseField(),
             ContextResponseField(),
             BasicReportWithFacetsResponseField(
-                default_item_types=DEFAULT_ITEM_TYPES,
+                default_item_types=public_item_types(request, DEFAULT_ITEM_TYPES),
                 reserved_keys=RESERVED_KEYS,
             ),
             AllResponseField(),
@@ -134,7 +135,7 @@ def multireport(context, request):
             IDResponseField(),
             ContextResponseField(),
             MultipleTypesReportWithFacetsResponseField(
-                default_item_types=DEFAULT_ITEM_TYPES,
+                default_item_types=public_item_types(request, DEFAULT_ITEM_TYPES),
                 reserved_keys=RESERVED_KEYS,
             ),
             AllResponseField(),
@@ -169,7 +170,7 @@ def matrix(context, request):
             SearchBaseResponseField(),
             ContextResponseField(),
             BasicMatrixWithFacetsResponseField(
-                default_item_types=DEFAULT_ITEM_TYPES,
+                default_item_types=public_item_types(request, DEFAULT_ITEM_TYPES),
                 reserved_keys=RESERVED_KEYS,
             ),
             FacetGroupsResponseField(),
@@ -199,7 +200,7 @@ def summary(context, request):
             SearchBaseResponseField(),
             ContextResponseField(),
             BasicMatrixWithFacetsResponseField(
-                default_item_types=DEFAULT_ITEM_TYPES,
+                default_item_types=public_item_types(request, DEFAULT_ITEM_TYPES),
                 matrix_definition_name=SUMMARY_MATRIX,
                 reserved_keys=RESERVED_KEYS,
             ),
@@ -230,7 +231,7 @@ def audit(context, request):
             SearchBaseResponseField(),
             ContextResponseField(),
             AuditMatrixWithFacetsResponseField(
-                default_item_types=DEFAULT_ITEM_TYPES,
+                default_item_types=public_item_types(request, DEFAULT_ITEM_TYPES),
                 reserved_keys=RESERVED_KEYS,
             ),
             FacetGroupsResponseField(),
@@ -251,7 +252,7 @@ def top_hits_raw(context, request):
         },
         response_fields=[
             RawTopHitsResponseField(
-                default_item_types=TOP_HITS_ITEM_TYPES,
+                default_item_types=public_item_types(request, TOP_HITS_ITEM_TYPES),
                 reserved_keys=RESERVED_KEYS,
             )
         ]
@@ -288,7 +289,7 @@ def search_generator(request):
         },
         response_fields=[
             BasicSearchResponseField(
-                default_item_types=DEFAULT_ITEM_TYPES,
+                default_item_types=public_item_types(request, DEFAULT_ITEM_TYPES),
                 reserved_keys=RESERVED_KEYS,
             )
         ]
