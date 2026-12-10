@@ -13,6 +13,7 @@
 * Extend `content_type` enum list to include `differential transcript expression quantifications`.
 * Extend `content_type` enum list to include `MPRA sequence designs`.
 * Extend `content_type` enum list to include `cell-cell communication scores`.
+* Extend `content_type` enum list to include `cell factor scores`, `gene program loadings`, and `gene program annotations` for cell states and gene program results.
 
 ### Schema version 11
 

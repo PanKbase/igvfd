@@ -110,6 +110,7 @@
             "enum": [
                 "barcode to element mapping",
                 "barcode to sample mapping",
+                "cell factor scores",
                 "cell-cell communication scores",
                 "data table",
                 "differential gene expression quantifications",
@@ -118,6 +119,8 @@
                 "element quantifications",
                 "elements reference",
                 "fold change over control",
+                "gene program annotations",
+                "gene program loadings",
                 "guide quantifications",
                 "guide RNA sequences",
                 "MPRA sequence designs",
