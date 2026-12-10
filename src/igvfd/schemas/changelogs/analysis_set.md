@@ -8,6 +8,7 @@
 * Add `de_comparison_class`, `de_contrast`, `de_trait`, `de_trait_description`, and `de_method` for differential expression analysis sets.
 * Add `demographic` to the `de_comparison_class` enum for age and sex analyses; `clinical_trait` now covers BMI, HbA1c and C-peptide.
 * Add `cell_cell_communication` to the `annotation_type` enum for cell-cell communication analysis results (e.g. LIANA+); it maps to the `Cell-cell communication` annotation category.
+* Add `cell_states` to the `annotation_type` enum for cell states and gene programs; it maps to the new `Cell states` annotation category.
 
 ### Schema version 7
 

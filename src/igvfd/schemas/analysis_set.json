@@ -256,6 +256,7 @@
                 "qtl_summary_statistics",
                 "credible_set_ld",
                 "cell_cell_communication",
+                "cell_states",
                 "unclear"
             ],
             "enum_titles": {
@@ -274,6 +275,7 @@
                 "qtl_summary_statistics": "QTL variant summary statistics",
                 "credible_set_ld": "LD among SNPs within a credible set",
                 "cell_cell_communication": "Cell-cell communication analysis results",
+                "cell_states": "Cell states and gene programs",
                 "unclear": "Not classifiable from description and assay title"
             },
             "submissionExample": {
