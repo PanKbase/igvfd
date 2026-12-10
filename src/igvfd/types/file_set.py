@@ -184,6 +184,7 @@ ANNOTATION_TYPE_TO_CATEGORY = {
     'qtl_summary_statistics': 'QTL and fine-mapping',
     'credible_set_ld': 'QTL and fine-mapping',
     'cell_cell_communication': 'Cell-cell communication',
+    'cell_states': 'Cell states',
     'unclear': 'Unclear',
 }
 
@@ -221,6 +222,7 @@ class AnalysisSet(FileSet):
                 'Resource',
                 'QTL and fine-mapping',
                 'Cell-cell communication',
+                'Cell states',
                 'Unclear',
             ],
             'notSubmittable': True,
