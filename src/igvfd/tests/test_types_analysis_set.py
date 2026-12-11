@@ -155,6 +155,13 @@ def test_annotation_category(testapp, analysis_set_base, measurement_set):
 
     testapp.patch_json(
         analysis_set_base['@id'],
+        {'annotation_type': 'gene_programs'}
+    )
+    res = testapp.get(analysis_set_base['@id']).json
+    assert res['annotation_category'] == 'Gene programs'
+
+    testapp.patch_json(
+        analysis_set_base['@id'],
         {'annotation_type': 'unclear'}
     )
     res = testapp.get(analysis_set_base['@id']).json
