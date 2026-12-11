@@ -9,7 +9,7 @@
 * Add `demographic` to the `de_comparison_class` enum for age and sex analyses; `clinical_trait` now covers BMI, HbA1c and C-peptide.
 * Add `cell_cell_communication` to the `annotation_type` enum for cell-cell communication analysis results (e.g. LIANA+); it maps to the `Cell-cell communication` annotation category.
 * Add `cell_states` to the `annotation_type` enum for cell states and gene programs; it maps to the new `Cell states` annotation category.
-* Add `gene_programs` to the `annotation_type` enum for gene program loadings and annotations; it maps to the new `Gene programs` annotation category. `cell_states` now covers cell states only.
+* Add `gene_programs` to the `annotation_type` enum for gene programs; it maps to the new `Gene programs` annotation category. `cell_states` now covers cell states only.
 
 ### Schema version 7
 
